@@ -1,0 +1,9 @@
+{
+  "apps": [
+    {
+      "name": "OmniVault",
+      "path": "web-omnivault",
+      "framework": "web"
+    }
+  ],
+}
